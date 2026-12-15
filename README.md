@@ -1,4 +1,4 @@
-#Parky Desktop for macOS#
+Parky Desktop for macOS
 
 A macOS preview that runs Parky’s Windows web frontend in a native window. A Swift host uses WKWebView for the interface and playback, and AppKit for fullscreen and the Dock icon.
 
