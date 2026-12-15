@@ -1,0 +1,2 @@
+f6d73af93c91b141a758a5aa457b24c182555bf720ce1523c1306f813f8663b0  Parky-Desktop-Installer.pkg
+0c65a894ec088090f8d5abbad55dc4122bca30aec3de0552727e0ae17cc442cc  Parky-Desktop-macOS.zip
